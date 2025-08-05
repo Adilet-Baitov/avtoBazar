@@ -6,12 +6,19 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+.wrapper {
+  max-width: 1080px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
 .authBlock {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  max-width: 1080px;
+  
   .socialNumbers {
     display: flex;
     align-items: center;
@@ -20,5 +27,76 @@ body {
     }
 
 
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headLinks {
+  display: flex;
+  li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    a {
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s ease;
+      &:hover {
+        color: #d6651a;       // меняем цвет текста
+        text-decoration: underline; // подчеркивание при наведении
+        cursor: pointer;      // курсор-ссылка
+      }
+    }
+  }
+}
+
+
+
+
+// ПОИСК
+
+.search {
+  position: relative;
+  width: 300px;
+
+  input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    transition: all 0.3s ease;
+    margin-right: 15px;
+
+    &:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+  }
+
+  button {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+
+    &:hover {
+      color: #007bff;
+    }
+
+    svg {
+      pointer-events: none;
+    }
   }
 }
