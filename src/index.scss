@@ -5,10 +5,11 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  
 }
 
 .wrapper {
-  max-width: 1080px;
+  max-width: 1200px;
   margin-right: auto;
   margin-left: auto;
 }
@@ -17,16 +18,13 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
+  padding: 5px;
+  background-color: #fff;
   
   .socialNumbers {
     display: flex;
     align-items: center;
-    img {
-      margin-right: 15px;
-    }
-
-
+    
   }
 }
 
@@ -34,10 +32,17 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  background-color: #8C2117;
+  padding: 0 5px 0 5px;
+  border-radius: 5px;
+  margin-bottom: 5px;
 }
 
 .headLinks {
   display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
   li {
     list-style: none;
     margin: 0;
@@ -48,6 +53,7 @@ body {
       text-decoration: none;
       color: #333;
       transition: color 0.3s ease;
+      color: white;
       &:hover {
         color: #d6651a;       // меняем цвет текста
         text-decoration: underline; // подчеркивание при наведении
@@ -57,26 +63,28 @@ body {
   }
 }
 
+//ТУТ БУДУТ ЦВЕТОВЫЕ КОДЫ И ОБЪЕКТЫ
 
-
+// ОСНОВНОЙ ЦВЕТ ФОНА - #F1E3C5
+// ЦВЕТ ШАПКИ И ШАПКИ ПОИСКОВЫХ ОБЪЕКТОВ - #8C2117 || hover #a34d45
+// ЦВЕТ ПОИСКОВЫХ ОБЪЕКТОВ И КНОПОК - #FAF0DC
+// ЦВЕТ КНОПОК - #e2c587
 
 // ПОИСК
 
-.search {
+.searchPlace {
   position: relative;
-  width: 300px;
+
 
   input {
-    width: 100%;
-    padding: 10px 40px 10px 15px;
+    padding: 10px 15px 10px 15px;
     border: 2px solid #ccc;
     border-radius: 25px;
     outline: none;
     transition: all 0.3s ease;
-    margin-right: 15px;
 
     &:focus {
-      border-color: #007bff;
+      border-color: #a34d45;
       box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
     }
   }
@@ -92,7 +100,7 @@ body {
     color: #666;
 
     &:hover {
-      color: #007bff;
+      color: #a34d45;
     }
 
     svg {

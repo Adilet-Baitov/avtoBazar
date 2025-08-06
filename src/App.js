@@ -1,3 +1,6 @@
+import React from "react";
+import Slider from "./components/Slider";
+
 
 
 function App() {
@@ -36,6 +39,12 @@ function App() {
           </div>
         </div>
       </header>
+      <section className="slideBlock">
+
+        <Slider />
+
+
+      </section>
     </div>
   );
 }
